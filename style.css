@@ -1,0 +1,19 @@
+
+body { font-family: Arial; margin: 0; }
+
+.footer { background-color: #124272; color: white; text-align: center; padding: 15px; }
+.header { background-color: white; color: white; text-align: center; padding: 15px; }
+
+.nav_menu a { background-color: #124272; color: white; text-align: center; padding: 15px; color: white; padding: 12px 20px; text-decoration: none; font-weight: bold; }
+
+.content { width: 80%; margin: 25px auto; }
+.box { background-color: #5ea4f3; border: 3px solid #124272; padding: 20px; text-align: center; }
+
+button { background-color: #124272; color: white; border: none; padding: 15px 30px; margin: 5px; font-size: 18px; text-decoration: none; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #124272; padding: 10px; text-align: left; }
+th { background-color: #124272; color: white; }
+
+.gallery img { width: 30%; border: 3px solid #124272; }
+

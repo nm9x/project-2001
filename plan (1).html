@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan a Visit - Saudi Heritage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <img src="C:\Users\PC\Downloads\saudi-heritage\images\yu_logo.png" alt="YU logo">
+    <h1>Saudi Heritage</h1>
+  </div>
+
+  <div class="nav_menu">
+    <a  href="index.html">Home</a>
+    <a  href="regions.html">Regions</a>
+    <a  href="traditions.html">Traditions</a>
+    <a class="active" href="plan.html">Plan a Visit</a>
+  </div>
+
+  <div class="content">
+    <h2>Plan a Visit</h2>
+      <label for="name">Full name</label>
+      <input type="text" id="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email">
+
+      <label for="phone">Phone (10 numbers)</label>
+      <input type="text" id="phone">
+
+      <label for="package">Package</label>
+      <select id="package">
+        <option value="250">Culture Day - 250 SAR</option>
+        <option value="600">Heritage Weekend - 600 SAR</option>
+        <option value="450">Desert Camp - 450 SAR</option>
+      </select>
+
+      <label for="visitors">Number of visitors</label>
+      <input type="text" id="visitors">
+
+      <button type="button" onclick="calculateTotal()">Calculate total</button>
+      <p id="result"></p>
+    </form>
+  </div>
+
+  <div class="footer">
+     <p>Student Name: (Qais nassar), ID: (202510418), Major: (software)</p>
+    <p>Student Name: (Hussam Aldeen Majde), ID: (202510197), Major: (software)</p>
+    <p>CIS 201 Project - Alyamamah University</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
